@@ -5,10 +5,10 @@ import json
 
 # --- CONFIGURATION ---
 # Replace with your Arduino's COM port (e.g., 'COM3' on Windows or '/dev/ttyUSB0' on Linux)
-SERIAL_PORT = 'COM3'
+SERIAL_PORT = 'COM5'
 BAUD_RATE = 9600
 # Replace with your Render IoT Backend URL
-SERVER_URL = "https://your-iot-backend.onrender.com"
+SERVER_URL = "https://merifasal-backend.onrender.com"
 
 def run_bridge():
     print(f"Starting Bridge: {SERIAL_PORT} <-> {SERVER_URL}")

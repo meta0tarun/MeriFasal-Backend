@@ -46,6 +46,7 @@ The bridge script forwards data from your USB port to the cloud.
 4. **Run the Bridge**:
    ```bash
    python bridge.py
+   .venv\Scripts\activate
    ```
 
 ---

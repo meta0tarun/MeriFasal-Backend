@@ -22,7 +22,7 @@ SCENARIOS = {
 
 @router.post("/load-scenario")
 async def load_scenario(payload: dict = Body(...)):
-    scenario_id = payload.get("scenarioId", "SC-02")
+    scenario_id = payload.get("scenario_id", "SC-02")
     if scenario_id not in SCENARIOS:
         raise HTTPException(status_code=404, detail="Scenario not found")
 
